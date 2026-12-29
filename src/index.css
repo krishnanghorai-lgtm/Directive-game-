@@ -1,0 +1,142 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Noto Serif Bengali", Georgia, serif;
+  --font-sans: "Hind Siliguri", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    height: 100%;
+    background-color: #0d0e11;
+    color: #ece8df;
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+
+  button,
+  a,
+  select,
+  input,
+  textarea {
+    font-family: inherit;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle cinematic grain overlay without hurting readability */
+.film-grain {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 0);
+  background-size: 3px 3px;
+}
+
+/* Realistic subtle portrait breathing & blinking micro-animations */
+@keyframes portrait-breathe {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(0, -3px, 0) scale(1.012);
+  }
+}
+
+@keyframes portrait-pulse-nervous {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  25% {
+    transform: translate3d(-1.5px, -1px, 0) scale(1.015);
+  }
+  75% {
+    transform: translate3d(1.5px, 0.5px, 0) scale(1.012);
+  }
+}
+
+@keyframes portrait-shock {
+  0% {
+    transform: scale(1);
+  }
+  30% {
+    transform: scale(1.045) translateY(-3px);
+  }
+  100% {
+    transform: scale(1.015) translateY(0);
+  }
+}
+
+@keyframes ken-burns-slow {
+  0%, 100% {
+    transform: scale(1.02) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.07) translate3d(-1.2%, -0.6%, 0);
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-breathe {
+  animation: portrait-breathe 5.5s ease-in-out infinite;
+}
+
+.animate-nervous {
+  animation: portrait-pulse-nervous 2.6s ease-in-out infinite;
+}
+
+.animate-shock {
+  animation: portrait-shock 0.45s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-ken-burns {
+  animation: ken-burns-slow 26s ease-in-out infinite;
+}
+
+.animate-fade-up {
+  animation: fade-up 0.24s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-breathe,
+  .animate-nervous,
+  .animate-shock,
+  .animate-ken-burns,
+  .animate-fade-up {
+    animation: none !important;
+  }
+}
+
+/* Clean custom scrollbars for dark dossier panels */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0d0e11;
+}
+::-webkit-scrollbar-thumb {
+  background: #2b2d34;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b59352;
+}

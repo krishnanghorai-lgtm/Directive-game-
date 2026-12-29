@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#0d0e11"/>
+  <rect x="34" y="34" width="444" height="444" rx="72" fill="none" stroke="#b59352" stroke-width="6" stroke-opacity="0.55"/>
+  <!-- Magnifying lens & crimson pinhole motif -->
+  <circle cx="240" cy="232" r="98" fill="#16181e" stroke="#b59352" stroke-width="14"/>
+  <circle cx="240" cy="232" r="66" fill="none" stroke="#b59352" stroke-width="2" stroke-opacity="0.35"/>
+  <circle cx="240" cy="232" r="18" fill="#9e2a2b"/>
+  <circle cx="212" cy="204" r="12" fill="#ece8df" fill-opacity="0.18"/>
+  <line x1="312" y1="304" x2="386" y2="378" stroke="#b59352" stroke-width="22" stroke-linecap="round"/>
+  <!-- Subtle horizontal dossier rule -->
+  <line x1="128" y1="418" x2="384" y2="418" stroke="#ece8df" stroke-width="3" stroke-opacity="0.25"/>
+</svg>
